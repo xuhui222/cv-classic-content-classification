@@ -1,0 +1,25 @@
+使用说明（非深度学习 · 经典计算机视觉课程大作业）
+
+题目：基于多尺度经典视觉内容特征与判别融合的图像分类方法研究
+作者：徐辉（学号：2026010085404015 ｜ 班级：2026计算机研究生班 ｜ 任课教师：王培娟）
+
+严格对标课程大作业全部考核要求：
+1. 任务类型：基于图像具体视觉内容的图像分类（100% 非深度学习，零神经网络）。
+2. 公开数据集（2个）：MNIST（6,000 训练 / 1,000 验证 / 10,000 官方测试）与 UCI OptDigits（1,000 训练 / 250 验证 / 547 独立测试），附缓存 SHA256 校验与分层划分清单。
+3. 模型数量（5 个经典基线 + 3 组消融/本文创新方法，共 8 组 × 2 数据集 = 16 次独立实验）：
+   - 基线 1：Raw + PCA + LinearSVM
+   - 基线 2：Spatial Uniform-LBP + RandomForest
+   - 基线 3：Multi-Scale Gabor FilterBank + ExtraTrees
+   - 基线 4：HOG + Cosine k-NN
+   - 基线 5：HOG + LinearSVM
+   - 消融 1：MS-HOG + Spatial LBP + LinearSVM
+   - 消融 2：MS-HOG + Spatial LBP + RBF-SVM
+   - 本文创新方法：MS-HL-FDR + PCA + RBF-SVM（多尺度梯度-纹理互补融合 + 解析式 Fisher 判别比自适应加权 + PCA 压缩 + RBF-SVM）
+4. SCI 格式报告：严格包含 Abstract、Keywords、Introduction、Related Works、Methodology、Experiments and Results、Discussion、Conclusion、References，交付 PDF / DOCX / TXT 三格式。
+5. 代码可复现与 Git 提交记录：已初始化规范 Git 仓库与多阶段提交历史，见《GitHub_Gitee推送指南.txt》。
+
+一键复现与核查：
+- 安装依赖：python -m pip install -r requirements.txt
+- 运行全部实验：python code/train_and_eval.py（或双击“运行实验.cmd”）
+- 生成图表与报告：python code/build_report.py
+- 核查数据与指标：python code/verify.py（或双击“核查实验.cmd”）
