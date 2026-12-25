@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+data/raw/
+data/*.npz
+results/*/test_predictions.csv
+*.tmp
+~$*.docx

@@ -1,0 +1,19 @@
+Third-Party Notices (Classic Computer Vision Project - Zero Deep Learning)
+
+This project implements classic handcrafted visual feature extraction and statistical
+machine learning classification on two public benchmarks without any deep learning frameworks.
+
+Public Datasets:
+- MNIST: Yann LeCun, Corinna Cortes, Christopher J.C. Burges.
+  https://yann.lecun.com/exdb/mnist/
+- UCI OptDigits: E. Alpaydin, C. Kaynak (UCI Machine Learning Repository, via scikit-learn).
+  https://archive.ics.uci.edu/dataset/80/optical+recognition+of+handwritten+digits
+
+Third-Party Libraries:
+- scikit-image (BSD 3-Clause): HOG and Uniform-LBP feature descriptors.
+- OpenCV (Apache 2.0): Multi-scale multi-orientation Gabor filter bank.
+- scikit-learn (BSD 3-Clause): PCA, StandardScaler, SVM, RandomForest, ExtraTrees, k-NN.
+- NumPy, Matplotlib, python-docx: Numerical processing, figures, and SCI report generation.
+
+All reported accuracies, Macro-F1 scores, confusion matrices, and latencies are computed
+from actual test predictions and verified by code/verify.py.
