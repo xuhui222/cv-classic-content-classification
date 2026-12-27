@@ -1,0 +1,30 @@
+GitHub 代码仓库与提交记录清单
+============================================================
+
+项目题目：基于多尺度经典视觉内容特征与判别融合的图像分类方法研究
+课程名称：计算机视觉 ｜ 任课教师：王培娟
+姓　　名：徐辉 ｜ 学　　号：2026010085404015 ｜ 班　　级：2026计算机研究生班
+提交日期：2026年12月
+
+【GitHub 公开仓库地址】
+https://github.com/xuhui222/cv-classic-content-classification
+
+【已推送至远端 main 分支的规范提交记录（Commits）】
+1. 5680130  feat(data): add reproducible MNIST and UCI OptDigits public dataset loaders with SHA256 verification
+   - 包含：code/dataset.py、MNIST 与 UCI OptDigits 公开数据集 SHA256 清单、requirements.txt、.gitignore、licenses/THIRD_PARTY_NOTICES.txt
+
+2. dfc919c  feat(models): implement 5 classic CV descriptors/baselines and MS-HL-FDR adaptive fusion
+   - 包含：code/features.py（Raw/LBP/Gabor/HOG/MS-HOG+LBP 与解析式 FDR 判别加权器）、code/train_and_eval.py（5 类经典基线 + 3 组消融/本文方法）
+
+3. f99a927  exp(eval): record dual-dataset benchmark results, ablation metrics and automated verification
+   - 包含：results/summary.json、全部 16 组模型 result.json、code/verify.py、verification.json（零深度学习与指标一致性核查通过）
+
+4. c0220de  docs(figures): add report/PDF builders, 5 academic figures and helper scripts
+   - 包含：code/build_report.py、code/export_pdf.py、figures/ 5 张 SCI 级学术图表、使用说明与一键复现/核查脚本
+
+5. 6afb219  docs(report): add final 5-page SCI-format PDF and DOCX course reports
+   - 包含：课程大作业报告.pdf（5 页 SCI 格式）、课程大作业报告.docx（可编辑版）
+
+【最终提交材料对照】
+（1）代码在 GitHub 的仓库与提交记录：https://github.com/xuhui222/cv-classic-content-classification
+（2）SCI 论文格式报告：课程大作业报告.pdf（5 页高清三线表排版，含完整个人信息）
