@@ -25,6 +25,9 @@ https://github.com/xuhui222/cv-classic-content-classification
 5. 6afb219  docs(report): add final 5-page SCI-format PDF and DOCX course reports
    - 包含：课程大作业报告.pdf（5 页 SCI 格式）、课程大作业报告.docx（可编辑版）
 
+（注：以上 5 次为提交记录主干；仓库已迁移至 xuhui222 名下，最新完整提交历史见仓库 Commits 页面：
+https://github.com/xuhui222/cv-classic-content-classification/commits/main）
+
 【最终提交材料对照】
 （1）代码在 GitHub 的仓库与提交记录：https://github.com/xuhui222/cv-classic-content-classification
 （2）SCI 论文格式报告：课程大作业报告.pdf（5 页高清三线表排版，含完整个人信息）
